@@ -1,0 +1,870 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: 0.1a\n"
+"Report-Msgid-Bugs-To: @content-aurora\n"
+"POT-Creation-Date: 2023-06-13 08:00+0000\n"
+"PO-Revision-Date: 2026-09-18 06:55+0000\n"
+"Last-Translator: AI Translation Service, 2026\n"
+"Language-Team: openedx-translation <openedx-translation@googlegroups.com>\n"
+"Language: da\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: lti_1p3/extensions/rest_framework/authentication.py:41
+msgid "Missing LTI 1.3 authentication token."
+msgstr "Manglende LTI 1.3-godkendelsestoken."
+
+#: lti_1p3/extensions/rest_framework/authentication.py:45
+msgid "Invalid token header. No credentials provided."
+msgstr "Ugyldig token-header. Ingen legitimationsoplysninger angivet."
+
+#: lti_1p3/extensions/rest_framework/authentication.py:49
+msgid "Invalid token header. Token string should not contain spaces."
+msgstr "Ugyldig token-header. Tokenstreng bør ikke indeholde mellemrum."
+
+#: lti_1p3/extensions/rest_framework/authentication.py:57
+msgid "LTI configuration not found."
+msgstr "LTI-konfiguration blev ikke fundet."
+
+#: lti_1p3/extensions/rest_framework/authentication.py:66
+msgid "Invalid token signature."
+msgstr "Ugyldig token-signatur."
+
+#: lti_xblock.py:135
+msgid "No valid user id found in endpoint URL"
+msgstr "Intet gyldigt bruger-id fundet i slutpunkts-URL"
+
+#: lti_xblock.py:148
+msgid "New"
+msgstr "Ny"
+
+#: lti_xblock.py:152
+msgid "Database"
+msgstr "Database"
+
+#: lti_xblock.py:155
+msgid "Existing"
+msgstr "Eksisterende"
+
+#: lti_xblock.py:263
+msgid "Display Name"
+msgstr "Vist navn"
+
+#: lti_xblock.py:265
+msgid ""
+"Enter the name learners see for this component. This name may also appear in"
+" reports."
+msgstr ""
+"Indtast det navn, som eleverne ser for denne komponent. Dette navn kan også "
+"fremgå i rapporterne."
+
+#: lti_xblock.py:268
+msgid "LTI Consumer"
+msgstr "LTI forbruger"
+
+#: lti_xblock.py:271
+msgid "Data Sharing Notice"
+msgstr "Meddelelse om datadeling"
+
+#: lti_xblock.py:273
+msgid ""
+"Enter a short notice about the tool. Use this field to explain why learner "
+"data may be shared with it."
+msgstr ""
+"Indtast en kort meddelelse om værktøjet. Brug dette felt til at forklare, "
+"hvorfor elevdata kan blive delt med det."
+
+#: lti_xblock.py:279
+msgid "Configuration Type"
+msgstr "Konfigurationstype"
+
+#: lti_xblock.py:284
+msgid ""
+"Select 'New' to configure a new LTI Tool. If your admin has provided you "
+"with ID of an existing reusable tool configuration, select 'Existing' and "
+"enter it in the text field on the right."
+msgstr ""
+"Vælg 'Ny' for at konfigurere et nyt LTI-værktøj. Hvis din administrator har "
+"givet dig ID'et på en eksisterende genanvendelig værktøjskonfiguration, skal"
+" du vælge 'Eksisterende' og indtaste det i tekstfeltet til højre."
+
+#: lti_xblock.py:290
+msgid "LTI Version"
+msgstr "LTI-version"
+
+#: lti_xblock.py:298
+msgid "Select the LTI version supported by your tool."
+msgstr "Vælg den LTI-version, der understøttes af dit værktøj."
+
+#: lti_xblock.py:303
+msgid "LTI Reusability ID"
+msgstr "LTI Genanvendeligheds-ID"
+
+#: lti_xblock.py:305
+msgid "Enter the ID of an existing reusable tool configuration."
+msgstr "Indtast ID'et på en eksisterende genanvendelig værktøjskonfiguration."
+
+#: lti_xblock.py:310
+msgid "Lti 1.3 passport ID that points to Lti1p3Passport table"
+msgstr "LTI 1.3 Passports-ID, der peger på Lti1p3Passport-tabellen"
+
+#: lti_xblock.py:313
+msgid "Passport ID for a reusable keys."
+msgstr "Passports-ID for genanvendelige nøgler."
+
+#: lti_xblock.py:317
+msgid "Launch URL"
+msgstr "Launch URL"
+
+#: lti_xblock.py:321
+msgid ""
+"Enter the launch URL for this tool. For LTI 1.3, this is the URL Open edX "
+"uses to launch the tool."
+msgstr ""
+"Indtast launch-URL'en for dette værktøj. For LTI 1.3 er dette den URL, Open "
+"edX bruger til at starte værktøjet."
+
+#: lti_xblock.py:325
+msgid "Tool Initiate Login URL (OIDC)"
+msgstr "Værktøjets OIDC-login-initierings-URL"
+
+#: lti_xblock.py:329
+msgid ""
+"Enter the tool’s OIDC login initiation URL. Open edX uses this URL to start "
+"the LTI 1.3 login flow."
+msgstr ""
+"Indtast værktøjets OIDC-logininitierings-URL. Open edX bruger denne URL til "
+"at starte LTI 1.3 login-flowet."
+
+#: lti_xblock.py:333
+msgid "Registered Redirect URIs"
+msgstr "Registrerede omdirigerings-URI&#39;er"
+
+#: lti_xblock.py:335
+msgid ""
+"Enter the redirect URIs this tool is allowed to use during login e.g. "
+"[\"https://tool.com\", \"https://tool_deeplink.com\"]. Leave this blank to "
+"use the launch URL and deep linking URL by default."
+msgstr ""
+"Indtast de omdirigerings-URI'er, som værktøjet må benytte under login, "
+"f.eks. [\"https://tool.com\", \"https://tool_deeplink.com\"]. Lad feltet "
+"være tomt for som standard at bruge launch-URL'en og deep linking-URL'en."
+
+#: lti_xblock.py:343
+msgid "Tool Public Key Mode"
+msgstr "Værktøjs offentlig nøgletilstand"
+
+#: lti_xblock.py:351
+msgid ""
+"Choose how Open edX will get the tool’s public key for validating signed "
+"messages."
+msgstr ""
+"Vælg, hvordan Open edX skal hente værktøjets offentlige nøgle til at "
+"validere signerede beskeder."
+
+#: lti_xblock.py:355
+msgid "Tool Keyset URL"
+msgstr "Værktøjets nøglesæt-URL"
+
+#: lti_xblock.py:359
+msgid ""
+"Enter the URL of the tool’s JWK keyset. Open edX uses this URL to retrieve "
+"the public keys needed to validate signed messages."
+msgstr ""
+"Indtast URL'en til værktøjets JWK-nøglesæt. Open edX bruger denne URL til at"
+" hente de offentlige nøgler, der skal bruges til at validere signerede "
+"beskeder."
+
+#: lti_xblock.py:364
+msgid "Tool Public Key"
+msgstr "Værktøjs offentlig nøgle"
+
+#: lti_xblock.py:369
+msgid ""
+"Enter the tool’s public key in PEM format (starts with -----BEGIN PUBLIC "
+"KEY-----). Use this when the tool provides a static public key directly."
+msgstr ""
+"Indtast værktøjets offentlige nøgle i PEM-format (starter med -----BEGIN "
+"PUBLIC KEY-----). Brug dette, når værktøjet direkte leverer en statisk "
+"offentlig nøgle."
+
+#: lti_xblock.py:375
+msgid "Names & Roles (NRPS)"
+msgstr "Navne & Roller (NRPS)"
+
+#: lti_xblock.py:377
+msgid ""
+"Enable this to allow the tool to access the names and roles of enrolled "
+"learners, if the tool supports NRPS."
+msgstr ""
+"Aktivér dette for at give værktøjet adgang til navnene og rollerne for "
+"tilmeldte elever, hvis værktøjet understøtter NRPS."
+
+#: lti_xblock.py:386
+msgid "Deep linking"
+msgstr "Dyb linking"
+
+#: lti_xblock.py:388
+msgid ""
+"Enable this if you want to deep link content from within the tool, in "
+"Studio."
+msgstr ""
+"Aktivér dette, hvis du vil oprette deep links til indhold fra inden for "
+"værktøjet, i Studio."
+
+#: lti_xblock.py:394
+msgid "Deep Linking Launch URL"
+msgstr "Deep Linking Launch URL"
+
+#: lti_xblock.py:398
+msgid ""
+"Enter the deep linking URL for this tool. If the tool does not specify one, "
+"enter the 'Launch URL' here."
+msgstr ""
+"Indtast deep linking-URL'en for dette værktøj. Hvis værktøjet ikke "
+"specificerer en, skal du indtaste 'Launch URL' her."
+
+#: lti_xblock.py:402
+msgid "Assignment and Grades"
+msgstr "Opgaver og karakterer"
+
+#: lti_xblock.py:404
+msgid "Declarative"
+msgstr "Deklarativ"
+
+#: lti_xblock.py:405
+msgid "Programmatic"
+msgstr "Programmatisk"
+
+#: lti_xblock.py:406 templates/html/lti_studio_edit/_step_advantage.html:30
+#: templates/html/lti_studio_edit/_step_advantage.html:114
+#: templates/html/lti_studio_edit/_step_review.html:97
+#: templates/html/lti_studio_edit/_step_review.html:218
+msgid "Disabled"
+msgstr "handicappet"
+
+#: lti_xblock.py:411
+msgid ""
+"Enable AGS and select functionality. 'Declarative' provides the tool with an"
+" existing line item. 'Programmatic' allows tools to create and manage line "
+"items."
+msgstr ""
+"Aktivér AGS og vælg funktionalitet. 'Deklarativ' giver værktøjet en "
+"eksisterende linjepost. 'Programmatisk' tillader værktøjer at oprette og "
+"administrere linjeposter."
+
+#: lti_xblock.py:418
+msgid "LTI Passport ID"
+msgstr "LTI Passports-ID"
+
+#: lti_xblock.py:420
+msgid ""
+"Select the LTI passport ID for this tool. This is the ID of the LTI passport"
+" that you created on Advanced Settings page."
+msgstr ""
+"Vælg LTI Passports-ID'en for dette værktøj. Dette er ID'et for den LTI "
+"passport, du oprettede på siden for avancerede indstillinger."
+
+#: lti_xblock.py:427
+msgid "LTI URL"
+msgstr "LTI-URL"
+
+#: lti_xblock.py:429
+msgid ""
+"Enter the launch URL for this tool. For LTI 1.1/1.2, this is the URL Open "
+"edX uses to launch the tool."
+msgstr ""
+"Indtast launch-URL'en for dette værktøj. For LTI 1.1/1.2 er dette den URL, "
+"Open edX bruger til at starte værktøjet."
+
+#: lti_xblock.py:437
+msgid "Custom Parameters"
+msgstr "tilpassede parametre"
+
+#: lti_xblock.py:439
+msgid ""
+"Enter key-value pairs to send with each launch e.g. [\"page=1\", "
+"\"color=white\"]."
+msgstr ""
+"Indtast nøgle-værdi-par, der skal sendes med hver lancering, f.eks. "
+"[\"page=1\", \"color=white\"]."
+
+#: lti_xblock.py:444
+msgid "Open tool in"
+msgstr "Åbn værktøj i"
+
+#: lti_xblock.py:446
+msgid ""
+"Choose how the tool opens for learners: inline in the page, in a modal, or "
+"in a new window."
+msgstr ""
+"Vælg, hvordan værktøjet åbnes for eleverne: inline på siden, i en modal "
+"eller i et nyt vindue."
+
+#: lti_xblock.py:457
+msgid "Launch Button Text"
+msgstr "Tekst på launch-knap"
+
+#: lti_xblock.py:459
+msgid ""
+"Enter the label shown on the launch button when the tool opens in a modal or"
+" new window."
+msgstr ""
+"Indtast den etiket, der vises på launch-knappen, når værktøjet åbnes i en "
+"modal eller et nyt vindue."
+
+#: lti_xblock.py:465
+msgid "Inline Height (px)"
+msgstr "Inline højde (px)"
+
+#: lti_xblock.py:467
+msgid "Enter the height of the inline iframe in pixels."
+msgstr "Indtast højden på den inline iframe i pixels."
+
+#: lti_xblock.py:473
+msgid "Modal Height (%)"
+msgstr "Modal højde (%)"
+
+#: lti_xblock.py:475
+msgid "Enter the modal height as a percentage of the browser window."
+msgstr "Indtast modalens højde som en procentdel af browservinduet."
+
+#: lti_xblock.py:481
+msgid "Modal Width (%)"
+msgstr "Modal bredde (%)"
+
+#: lti_xblock.py:483
+msgid "Enter the modal width as a percentage of the browser window."
+msgstr "Indtast modalens bredde som en procentdel af browservinduet."
+
+#: lti_xblock.py:489
+msgid "This activity is graded"
+msgstr "Denne aktivitet bedømmes"
+
+#: lti_xblock.py:490
+msgid "Enable this if the tool sends a numeric score back to Open edX."
+msgstr ""
+"Aktivér dette, hvis værktøjet sender en numerisk score tilbage til Open edX."
+
+#: lti_xblock.py:495
+msgid "Grade Weight"
+msgstr "Karaktervægt"
+
+#: lti_xblock.py:497
+msgid "Enter the maximum number of points for this component."
+msgstr "Indtast det maksimale antal point for denne komponent."
+
+#: lti_xblock.py:504
+msgid ""
+"The score kept in the xblock KVS -- duplicate of the published score in "
+"django DB"
+msgstr ""
+"Scoren indeholdt i xblock KVS - kopiér den offentliggjorte score i/til "
+"Django DB"
+
+#: lti_xblock.py:509
+msgid "Comment as returned from grader, LTI2.0 spec"
+msgstr "Kommentar som returneret fra grader, LTI2.0 spec"
+
+#: lti_xblock.py:514
+msgid "Hide External Tool"
+msgstr "Skjul eksternt værktøj"
+
+#: lti_xblock.py:516
+msgid ""
+"Enable this to hide launch button and iframe so you use the component for "
+"grade sync etc."
+msgstr ""
+"Aktivér dette for at skjule launch-knappen og iframe'en, så du kan bruge "
+"komponenten til gradesync mv."
+
+#: lti_xblock.py:522
+msgid "Accept grades after due date"
+msgstr "Accepter karakterer efter forfaldsdato"
+
+#: lti_xblock.py:523
+msgid ""
+"Enable this to allow the tool to send grades after the due date has passed."
+msgstr ""
+"Aktivér dette for at tillade værktøjet at sende karakterer, efter "
+"forfaldsdatoen er overskredet."
+
+#: lti_xblock.py:531
+msgid "Share Username"
+msgstr "Del brugernavn"
+
+#. Translators: This is used to request the user's username for a third party
+#. service.
+#: lti_xblock.py:533
+msgid "Enable this to send the learner’s username to the tool."
+msgstr "Aktivér dette for at sende elevens brugernavn til værktøjet."
+
+#: lti_xblock.py:538
+msgid "Share Full name"
+msgstr "Del fulde navn"
+
+#. Translators: This is used to request the user's full name for a third party
+#. service.
+#: lti_xblock.py:540
+msgid "Enable this to send the learner’s full name to the tool."
+msgstr "Aktivér dette for at sende elevens fulde navn til værktøjet."
+
+#: lti_xblock.py:545
+msgid "Share Email"
+msgstr "Del e-mail"
+
+#. Translators: This is used to request the user's email for a third party
+#. service.
+#: lti_xblock.py:547
+msgid "Enable this to send the learner’s email address to the tool."
+msgstr "Aktivér dette for at sende elevens e-mailadresse til værktøjet."
+
+#: lti_xblock.py:553
+msgid "Send extra parameters"
+msgstr "Send ekstra parametre"
+
+#: lti_xblock.py:554
+msgid ""
+"Enable this to send extra parameters (may contain PII). Consult site admin "
+"for details."
+msgstr ""
+"Aktivér dette for at sende ekstra parametre (kan indeholde personfølsomme "
+"oplysninger). Kontakt webstedsadministratoren for nærmere oplysninger."
+
+#: lti_xblock.py:628
+msgid "Custom Parameters must be a list"
+msgstr "Brugerdefinerede parametre skal være en liste"
+
+#: lti_xblock.py:635
+msgid "Custom Parameters should be strings in \"x=y\" format."
+msgstr ""
+"Brugerdefinerede parametre skal være strenge i formatet &quot;x=y&quot;."
+
+#: lti_xblock.py:645
+msgid ""
+"Reusable configuration ID must be set when using external config (Example: "
+"\"x:y\")."
+msgstr ""
+"Genanvendeligt konfigurations-id skal indstilles, når du bruger ekstern "
+"konfiguration (eksempel: &quot;x:y&quot;)."
+
+#: lti_xblock.py:669
+msgid ""
+"The specified LTI ID is not configured in this course's Advanced Settings."
+msgstr ""
+"Det angivne LTI-id er ikke konfigureret i dette kursuss avancerede "
+"indstillinger."
+
+#: lti_xblock.py:803 lti_xblock.py:1182
+msgid "Could not get user data for current request"
+msgstr "Kunne ikke hente brugerdata for den aktuelle anmodning"
+
+#: lti_xblock.py:843
+msgid ""
+"Could not parse LTI passport: {lti_passport!r}. Should be \"id:key:secret\" "
+"string."
+msgstr ""
+"Kunne ikke parse LTI-pas: {lti_passport!r}. Bør være "
+"&quot;id:nøgle:hemmelig&quot; streng."
+
+#: lti_xblock.py:861 lti_xblock.py:875 lti_xblock.py:891
+msgid "Could not get user id for current request"
+msgstr "Kunne ikke hente bruger-id for den aktuelle anmodning"
+
+#: lti_xblock.py:1053
+msgid ""
+"Could not parse custom parameter: {custom_parameter!r}. Should be \"x=y\" "
+"string."
+msgstr ""
+"Kunne ikke parse tilpasset parameter: {custom_parameter!r}. Bør være "
+"&quot;x=y&quot; streng."
+
+#: lti_xblock.py:1596
+msgid "[LTI]: Real user not found against anon_id: {}"
+msgstr "[LTI]: Virkelig bruger blev ikke fundet mod anon_id: {}"
+
+#: models.py:61
+msgid "Platform's generated Private key. Keep this value secret."
+msgstr "Platformens genererede private nøgle. Hold denne værdi hemmelig."
+
+#: models.py:67
+msgid "Platform's generated Private key ID"
+msgstr "Platformens genererede private nøgle-id"
+
+#: models.py:72
+msgid "Platform's generated JWK keyset."
+msgstr "Platformens genererede JWK-nøglesæt."
+
+#: models.py:78
+msgid "Client ID used by LTI tool"
+msgstr "Klient-id brugt af LTI-værktøjet"
+
+#: models.py:159
+msgid ""
+"LTI Configuration stored on the model for LTI 1.3 must have a value for one "
+"of lti_1p3_tool_public_key or lti_1p3_tool_keyset_url."
+msgstr ""
+"LTI-konfiguration, der er gemt på modellen for LTI 1.3, skal have en værdi "
+"for en af lti_1p3_tool_public_key eller lti_1p3_tool_keyset_url."
+
+#: models.py:203
+msgid "Configuration Stored on XBlock fields"
+msgstr "Konfiguration gemt på XBlock-felter"
+
+#: models.py:204
+msgid "Configuration Stored on this model"
+msgstr "Konfiguration gemt på denne model"
+
+#: models.py:205
+msgid "Configuration Stored on external service"
+msgstr "Konfiguration gemt på ekstern tjeneste"
+
+#: models.py:239
+msgid "LTI configuration data."
+msgstr "LTI-konfigurationsdata."
+
+#: models.py:246
+msgid "The URL of the external tool that initiates the launch."
+msgstr "URL&#39;en på det eksterne værktøj, der starter lanceringen."
+
+#: models.py:251
+msgid "Client key provided by the LTI tool provider."
+msgstr "Klientnøgle leveret af LTI-værktøjsudbyderen."
+
+#: models.py:257
+msgid "Client secret provided by the LTI tool provider."
+msgstr "Klienthemmelighed leveret af LTI-værktøjsudbyderen."
+
+#: models.py:346
+msgid "LTI Configuration stores on XBlock needs a block location set."
+msgstr ""
+"LTI-konfigurationsbutikker på XBlock har brug for et blokplaceringssæt."
+
+#: models.py:351
+msgid ""
+"LTI Configuration using reusable configuration needs a external ID in "
+"\"x:y\" format."
+msgstr ""
+"LTI-konfiguration, der bruger genbrugelig konfiguration, kræver et eksternt "
+"ID i &quot;x:y&quot;-format."
+
+#: models.py:356
+msgid "LTI Configuration for 1.3 requires passport to be set."
+msgstr "LTI-konfiguration for 1.3 kræver, at passport er indstillet."
+
+#: models.py:361
+msgid ""
+"CONFIG_ON_XBLOCK and CONFIG_EXTERNAL are not supported for LTI 1.3 "
+"Proctoring Services."
+msgstr ""
+"CONFIG_ON_XBLOCK og CONFIG_EXTERNAL understøttes ikke for LTI 1.3 Proctoring"
+" Services."
+
+#: models.py:369
+msgid "Invalid LTI configuration."
+msgstr "Ugyldig LTI-konfiguration."
+
+#: plugin/views.py:685
+msgid "The selected content type is not supported by Open edX."
+msgstr "Den valgte indholdstype understøttes ikke af Open edX."
+
+#: plugin/views.py:700
+msgid "You don't have access to save LTI Content Items."
+msgstr "Du har ikke adgang til at gemme LTI-indholdselementer."
+
+#: plugin/views.py:701
+msgid ""
+"Please check that you have course staff permissions and double check this "
+"block's LTI settings."
+msgstr ""
+"Tjek venligst, at du har kursuspersonaletilladelser, og dobbelttjek denne "
+"bloks LTI-indstillinger."
+
+#: templates/html/lti-dl/dl_response_error.html:6
+msgid "LTI Deep Linking failed."
+msgstr "LTI Deep Linking mislykkedes."
+
+#: templates/html/lti-dl/dl_response_saved.html:6
+msgid "LTI Deep Linking"
+msgstr "LTI Deep Linking"
+
+#: templates/html/lti-dl/dl_response_saved.html:10
+msgid "The LTI Deep Linking content was successfully saved in the LMS."
+msgstr "LTI Deep Linking-indholdet blev gemt i LMS."
+
+#: templates/html/lti-dl/dl_response_saved.html:13
+msgid "You can safely close this page now."
+msgstr "Du kan roligt lukke denne side nu."
+
+#: templates/html/lti_1p3_permission_error.html:10
+msgid "Unauthorized."
+msgstr "Uberettiget."
+
+#: templates/html/lti_1p3_permission_error.html:13
+msgid ""
+"Students don't have permissions to perform LTI Deep Linking configuration "
+"launches."
+msgstr ""
+"Elever har ikke tilladelser til at udføre LTI Deep Linking-"
+"konfigurationslanceringer."
+
+#: templates/html/lti_1p3_studio.html:3
+msgid "LTI 1.3 Launches can only be performed from the LMS."
+msgstr "LTI 1.3 Lanceringer kan kun udføres fra LMS."
+
+#: templates/html/lti_1p3_studio.html:7
+msgid ""
+"To set up the LTI integration, you need to register the LMS in the tool with"
+" the information provided below."
+msgstr ""
+"For at konfigurere LTI-integrationen skal du registrere LMS i værktøjet med "
+"oplysningerne nedenfor."
+
+#: templates/html/lti_1p3_studio.html:11
+msgid "Client ID: "
+msgstr "Kunde-id: "
+
+#: templates/html/lti_1p3_studio.html:16
+msgid "Deployment ID: "
+msgstr "Implementerings-id: "
+
+#: templates/html/lti_1p3_studio.html:21
+msgid "Keyset URL: "
+msgstr "Nøglesæt-URL: "
+
+#: templates/html/lti_1p3_studio.html:26
+msgid "Access Token URL: "
+msgstr "Adgangstoken-URL: "
+
+#: templates/html/lti_1p3_studio.html:31
+msgid "Login URL: "
+msgstr "Login-URL: "
+
+#: templates/html/lti_1p3_studio.html:39
+msgid "Deep Linking is configured on this tool."
+msgstr "Deep Linking er konfigureret på dette værktøj."
+
+#: templates/html/lti_1p3_studio.html:40
+msgid "The Deep Linking configuration stored is presented below:"
+msgstr "Den gemte Deep Linking-konfiguration er præsenteret nedenfor:"
+
+#: templates/html/lti_1p3_studio.html:45
+msgid "If you run deep linking again, the content above will be replaced."
+msgstr "Hvis du kører dybe links igen, vil indholdet ovenfor blive erstattet."
+
+#: templates/html/lti_1p3_studio.html:49
+msgid "You can configure this tool's content using LTI Deep Linking."
+msgstr ""
+"Du kan konfigurere dette værktøjs indhold ved hjælp af LTI Deep Linking."
+
+#: templates/html/lti_1p3_studio.html:50
+msgid "To do that, make sure the block is published and click the link below:"
+msgstr ""
+"For at gøre det skal du sørge for, at blokeringen er offentliggjort og "
+"klikke på linket nedenfor:"
+
+#: templates/html/lti_1p3_studio.html:53
+msgid "Deep Linking Launch - Configure tool"
+msgstr "Deep Linking Launch - Konfigurer værktøj"
+
+#: templates/html/lti_launch.html:27
+msgid "Press to Launch"
+msgstr "Tryk for at starte/udrulle"
+
+#: templates/html/lti_launch_error.html:10
+msgid "There was an error while launching the LTI tool: "
+msgstr "Der opstod en fejl under lancering af LTI-værktøjet: "
+
+#: templates/html/lti_launch_error.html:16
+#: templates/html/lti_proctoring_start_error.html:13
+msgid ""
+"If you're seeing this on a live course, please contact the course staff."
+msgstr ""
+"Hvis du ser dette på et live kursus, bedes du kontakte kursuspersonalet."
+
+#: templates/html/lti_proctoring_start_error.html:10
+msgid "There was an error while starting your LTI proctored assessment."
+msgstr "Der opstod en fejl under start af din LTI-prøvevurdering."
+
+#: templates/html/lti_start_assessment.html:11
+msgid "Sending you back to your exam."
+msgstr "Sender dig tilbage til din eksamen."
+
+#: templates/html/lti_start_assessment.html:15
+msgid "Return to exam."
+msgstr "Vend tilbage til eksamen."
+
+#: templates/html/lti_studio_edit/_actions.html:5
+msgid "Previous"
+msgstr "Forrige"
+
+#: templates/html/lti_studio_edit/_actions.html:10
+#: static/js/xblock_lti_consumer.js:143
+msgid "Cancel"
+msgstr "Afbestille"
+
+#: templates/html/lti_studio_edit/_actions.html:13
+msgid "Next"
+msgstr "Næste"
+
+#: templates/html/lti_studio_edit/_actions.html:16
+msgid "Save"
+msgstr "Gem"
+
+#: templates/html/lti_studio_edit/_step_advantage.html:20
+#: templates/html/lti_studio_edit/_step_advantage.html:104
+#: templates/html/lti_studio_edit/_step_review.html:87
+#: templates/html/lti_studio_edit/_step_review.html:208
+msgid "Enabled"
+msgstr "Aktiveret"
+
+#: templates/html/lti_studio_edit/_step_advantage.html:142
+msgid "Public Key"
+msgstr "Offentlig nøgle"
+
+#: templates/html/lti_studio_edit/_step_advantage.html:152
+msgid "Keyset URL"
+msgstr "Nøglesæt-URL"
+
+#: templates/html/lti_studio_edit/_step_review.html:22
+msgid "Grading"
+msgstr "Bedømmelse"
+
+#: templates/html/lti_studio_edit/_step_review.html:39
+msgid "Graded"
+msgstr "Bedømt"
+
+#: templates/html/lti_studio_edit/_step_review.html:49
+msgid "Ungraded"
+msgstr "Ikke bedømt"
+
+#: templates/html/lti_studio_edit/_step_review.html:108
+msgid "Advanced Information Sharing"
+msgstr "Avanceret informationsdeling"
+
+#: templates/html/lti_studio_edit/_step_review.html:174
+msgid "Administrators can enable advanced sharing options for LTI components."
+msgstr ""
+"Administratorer kan aktivere avancerede delingsmuligheder for LTI-"
+"komponenter."
+
+#: templates/html/lti_studio_edit/_step_review.html:179
+msgid "Learn more."
+msgstr "Lær mere."
+
+#: templates/html/lti_studio_edit/_step_review.html:229
+msgid "Appearance Options"
+msgstr "Udseendeindstillinger"
+
+#: templates/html/lti_studio_edit/_step_review.html:246
+msgid "True"
+msgstr "Sand"
+
+#: templates/html/lti_studio_edit/_step_review.html:256
+msgid "False"
+msgstr "Falsk"
+
+#: templates/html/lti_studio_edit/_step_setup.html:5
+msgid "LTI Configuration"
+msgstr "LTI-konfiguration"
+
+#: templates/html/lti_studio_edit/_step_setup.html:105
+msgid "LTI 1.1/1.2 Configuration"
+msgstr "LTI 1.1/1.2-konfiguration"
+
+#: templates/html/lti_studio_edit/_step_setup.html:119
+msgid "LTI 1.3 Configuration"
+msgstr "LTI 1.3-konfiguration"
+
+#: templates/html/lti_studio_edit/_stepper_header.html:10
+msgid "Setup"
+msgstr "Opsætning"
+
+#: templates/html/lti_studio_edit/_stepper_header.html:21
+msgid "Advantage Settings"
+msgstr "Fordelsindstillinger"
+
+#: templates/html/lti_studio_edit/_stepper_header.html:33
+msgid "Review Options"
+msgstr "Gennemgangsindstillinger"
+
+#: static/js/xblock_lti_consumer.js:145
+msgid "OK"
+msgstr "Okay"
+
+#: static/js/xblock_lti_consumer.js:174
+msgid ""
+"Click OK to have your username, full name, and e-mail address sent to a 3rd "
+"party application."
+msgstr ""
+"Klik på OK for at få dit brugernavn, fulde navn og e-mailadresse sendt til "
+"en tredjepartsapplikation."
+
+#: static/js/xblock_lti_consumer.js:178
+msgid ""
+"Click OK to have your username and e-mail address sent to a 3rd party "
+"application."
+msgstr ""
+"Klik på OK for at få dit brugernavn og din e-mailadresse sendt til en "
+"tredjepartsapplikation."
+
+#: static/js/xblock_lti_consumer.js:181
+msgid ""
+"Click OK to have your username and full name sent to a 3rd party "
+"application."
+msgstr ""
+"Klik på OK for at få dit brugernavn og fulde navn sendt til en "
+"tredjepartsapplikation."
+
+#: static/js/xblock_lti_consumer.js:184
+msgid ""
+"Click OK to have your full name and e-mail address sent to a 3rd party "
+"application."
+msgstr ""
+"Klik på OK for at få dit fulde navn og din e-mailadresse sendt til en "
+"tredjepartsapplikation."
+
+#: static/js/xblock_lti_consumer.js:187
+msgid "Click OK to have your username sent to a 3rd party application."
+msgstr ""
+"Klik på OK for at få dit brugernavn sendt til en tredjepartsapplikation."
+
+#: static/js/xblock_lti_consumer.js:189
+msgid "Click OK to have your full name sent to a 3rd party application."
+msgstr ""
+"Klik på OK for at få dit fulde navn sendt til en tredjepartsapplikation."
+
+#: static/js/xblock_lti_consumer.js:191
+msgid "Click OK to have your e-mail address sent to a 3rd party application."
+msgstr ""
+"Klik på OK for at få din e-mailadresse sendt til en tredjepartsapplikation."
+
+#: static/js/xblock_lti_consumer.js:198
+msgid "Click Cancel to return to this page without sending your information."
+msgstr ""
+"Klik på Annuller for at vende tilbage til denne side uden at sende dine "
+"oplysninger."
+
+#: static/js/xblock_studio_view.js:594 static/js/xblock_studio_view.js:608
+#: static/js/xblock_studio_view.js:644
+msgid "Unable to update settings"
+msgstr "Kunne ikke opdatere indstillinger"
+
+#: static/js/xblock_studio_view.js:595
+msgid "Unable to parse the custom parameters."
+msgstr "Kunne ikke fortolke de brugerdefinerede parametre."
+
+#: static/js/xblock_studio_view.js:609
+msgid "Unable to parse the redirect URIs."
+msgstr "Kunne ikke fortolke omdirigerings-URI'erne."
+
+#: static/js/xblock_studio_view.js:629
+msgid ""
+"This may be happening because of an error with our server or your internet "
+"connection. Try refreshing the page or making sure you are online."
+msgstr ""
+"Dette kan skyldes en fejl med vores server eller din internetforbindelse. "
+"Prøv at opdatere siden eller sikre dig, at du er online."

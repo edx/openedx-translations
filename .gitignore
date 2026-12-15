@@ -1,0 +1,36 @@
+__pycache__
+.pytest_cache
+*,cover
+.coverage
+htmlcov
+
+# msgfmt sometimes leaves these behind in the root directory
+/*.mo
+
+# Ignore the temp en.json copies for transifex_input.json for validation purposes
+**/messages/en.json
+
+# IntelliJ IDEA
+.idea/
+
+# VSCode
+.vscode/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# Dependency directories
+node_modules/
+
+# Optional npm cache directory
+.npm
+
+# dotenv environment variable files
+.env
+.env.*
+!.env.example
+
+# MacOS
+.DS_Store

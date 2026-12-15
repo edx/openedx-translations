@@ -1,0 +1,219 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: 0.1a\n"
+"Report-Msgid-Bugs-To: @content-aurora\n"
+"POT-Creation-Date: 2023-06-13 08:00+0000\n"
+"PO-Revision-Date: 2026-09-10 10:08+0000\n"
+"Last-Translator: AI Translation Service, 2026\n"
+"Language-Team: openedx-translation <openedx-translation@googlegroups.com>\n"
+"Language: it_IT\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=n == 1 ? 0 : n != 0 && n % 1000000 == 0 ? 1 : 2;\n"
+
+#: models.py:39
+msgid "Display Correctness?"
+msgstr "Mostra correttezza?"
+
+#: models.py:41
+msgid ""
+"This is a flag that indicates if the indicator icon should be displayed "
+"after a student enters their response"
+msgstr ""
+"Questo flag indica se l'icona dell'indicatore debba essere visualizzata dopo"
+" che lo studente ha inserito la propria risposta"
+
+#: models.py:49
+msgid "Display Other Student Responses"
+msgstr "Mostra le risposte degli altri studenti"
+
+#: models.py:51
+msgid ""
+"This will display other student responses to the student after they submit "
+"their response."
+msgstr ""
+"Questo mostrerà al studente le risposte degli altri studenti dopo che ha "
+"inviato la propria risposta"
+
+#: models.py:60
+msgid "System selected answers to give to students"
+msgstr "Risposte selezionate dal sistema da fornire agli studenti"
+
+#: models.py:63
+msgid "Display Name"
+msgstr "Nome da visualizzare"
+
+#: models.py:65
+msgid "This is the title for this question type"
+msgstr "Questo è il titolo per questo tipo di domanda"
+
+#: models.py:71
+msgid "Full-Credit Key Phrases"
+msgstr "Frasi chiave per pieno punteggio"
+
+#: models.py:73
+msgid ""
+"This is a list of words or phrases, one of which must be present in order "
+"for the student's answer to receive full credit"
+msgstr ""
+"Questa è una lista di parole o frasi, una delle quali deve essere presente "
+"affinché la risposta dello studente riceva il pieno punteggio"
+
+#: models.py:81
+msgid "Half-Credit Key Phrases"
+msgstr "Frasi chiave per credito parziale"
+
+#: models.py:83
+msgid ""
+"This is a list of words or phrases, one of which must be present in order "
+"for the student's answer to receive half credit"
+msgstr ""
+"Questa è una lista di parole o frasi, una delle quali deve essere presente "
+"affinché la risposta dello studente riceva il credito parziale"
+
+#: models.py:91
+msgid "Maximum Number of Attempts"
+msgstr "Numero massimo di tentativi"
+
+#: models.py:93
+msgid ""
+"This is the maximum number of times a student is allowed to attempt the "
+"problem"
+msgstr ""
+"Questo è il numero massimo di volte in cui uno studente può tentare di "
+"risolvere il problema"
+
+#: models.py:101
+msgid "Maximum Word Count"
+msgstr "Conteggio massimo di parole"
+
+#: models.py:103
+msgid "This is the maximum number of words allowed for this question"
+msgstr "Questo è il numero massimo di parole consentite per questa domanda"
+
+#: models.py:111
+msgid "Minimum Word Count"
+msgstr "Conteggio minimo di parole"
+
+#: models.py:113
+msgid "This is the minimum number of words required for this question"
+msgstr "Questo è il numero minimo di parole richieste per questa domanda"
+
+#: models.py:121
+msgid "Prompt"
+msgstr "Indicazione"
+
+#: models.py:123
+msgid ""
+"This is the prompt students will see when asked to enter their response"
+msgstr ""
+"Questa è l'indicazione che gli studenti vedranno quando verranno invitati a "
+"inserire la loro risposta"
+
+#: models.py:131
+msgid "Submission Received Message"
+msgstr "Messaggio di conferma della consegna"
+
+#: models.py:133
+msgid "This is the message students will see upon submitting their response"
+msgstr ""
+"Questo è il messaggio che gli studenti vedranno al momento dell'invio della "
+"loro risposta"
+
+#: models.py:140
+msgid "Weight"
+msgstr "Peso"
+
+#: models.py:142
+msgid "This assigns an integer value representing the weight of this problem"
+msgstr ""
+"Questo assegna un valore intero che rappresenta il peso di questo problema"
+
+#: models.py:150
+msgid "Draft Received Message"
+msgstr "Messaggio di ricezione della bozza"
+
+#: models.py:152
+msgid "This is the message students will see upon submitting a draft response"
+msgstr ""
+"Questo è il messaggio che gli studenti vedranno quando invieranno una bozza "
+"di risposta"
+
+#: templates/view.html:15
+msgid ""
+"Allow my response to possibly be visible by other learners after submitting "
+"their response"
+msgstr ""
+"Consenti che la mia risposta possa essere eventualmente visibile ad altri "
+"studenti dopo l'invio della stessa"
+
+#: templates/view.html:21 templates/view.html:24
+msgid "Checking..."
+msgstr "Controllo in corso..."
+
+#: templates/view.html:21 templates/view.html:22
+msgid "Submit"
+msgstr "Invia"
+
+#: templates/view.html:24 templates/view.html:25
+msgid "Save"
+msgstr "Salva"
+
+#: templates/view.html:34
+msgid "Hide"
+msgstr "Nascondi"
+
+#: templates/view.html:35
+msgid "Show"
+msgstr "Mostra"
+
+#: templates/view.html:36
+msgid "peer responses"
+msgstr "Risposte dei compagni"
+
+#: templates/view.html:38
+msgid "Submissions by others"
+msgstr "Sottomissioni degli altri"
+
+#: templates/view.html:39 templates/view.html:43
+msgid "No responses to show at this time"
+msgstr "Nessuna risposta da mostrare in questo momento"
+
+#: views.py:126
+#, python-brace-format
+msgid "{weight} point possible"
+msgid_plural "{weight} points possible"
+msgstr[0] "{weight} punto possibile"
+msgstr[1] "{weight} punti possibili"
+msgstr[2] "{weight} punti possibili"
+
+#: views.py:134
+#, python-brace-format
+msgid "{score_string}/{weight} point"
+msgid_plural "{score_string}/{weight} points"
+msgstr[0] "{score_string}/{weight} punto"
+msgstr[1] "{score_string}/{weight} punti"
+msgstr[2] "{score_string}/{weight} punti"
+
+#: views.py:147
+#, python-brace-format
+msgid "You have used {count_attempts} of {max_attempts} submission"
+msgid_plural "You have used {count_attempts} of {max_attempts} submissions"
+msgstr[0] "Hai usato {count_attempts} di {max_attempts} invio"
+msgstr[1] "Hai usato {count_attempts} di {max_attempts} invii"
+msgstr[2] "Hai usato {count_attempts} di {max_attempts} invii"
+
+#: views.py:171
+#, python-brace-format
+msgid "Your response must be between {min} and {max} word."
+msgid_plural "Your response must be between {min} and {max} words."
+msgstr[0] "La tua risposta deve contenere tra {min} e {max} parola."
+msgstr[1] "La tua risposta deve contenere tra {min} e {max} parole."
+msgstr[2] "La tua risposta deve contenere tra {min} e {max} parole."
+
+#: views.py:267
+#, python-brace-format
+msgid "Invalid Word Count. {word_count_message}"
+msgstr "Conteggio parole non valido. {word_count_message}"
