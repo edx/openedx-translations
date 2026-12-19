@@ -81,6 +81,7 @@ These 3 jobs authenticate using `EDX_TRANSLATIONS_PROD_CLIENT_ID/SECRET` and an 
 All JavaScript apps are registered in `javascriptApplications`. Each entry is keyed by repo name with an optional config object supporting these fields:
 
 - **`owner`** — GitHub org (defaults to `edx`)
+- **`ref`** — branch to extract source strings from (defaults to the repo's default branch). Set it to the branch that is actually deployed, e.g. `frontend-app-learner-dashboard` ships its `frontend-base` branch. Regular (non-monorepo) apps only. A manual run's `ref` input overrides it
 - **`pathOverride`** — overrides the default `src/i18n` path for source/translated files; only supported for non-monorepo apps (monorepo subpackages always use `packages/<package>/src/i18n`)
 - **`subpackages`** — list of package directory names inside a monorepo's `packages/` directory; presence of this key marks the repo as a monorepo
 

@@ -50,6 +50,7 @@ jobs:
               .map(([repo, config]) => ({
                 owner: config.owner ?? 'edx',
                 repo,
+                ref: config.ref ?? '',
               }));
 
             const javascriptReposWithSubpackages = Object.entries(javascriptApplications)
@@ -406,7 +407,8 @@ jobs:
         uses: actions/checkout@v5
         with:
           repository: ${{ matrix.repo_config.owner }}/${{ matrix.repo_config.repo }}
-          ref: ${{ github.event.inputs.ref }}
+          # A manual run's ref input wins; otherwise use the app's configured ref (default branch if unset).
+          ref: ${{ github.event.inputs.ref || matrix.repo_config.ref }}
           path: translations/${{ matrix.repo_config.repo }}
           token: ${{ steps.generate_token.outputs.token }}
 
