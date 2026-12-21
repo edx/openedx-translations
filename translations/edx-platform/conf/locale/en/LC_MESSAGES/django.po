@@ -47,7 +47,7 @@ msgstr ""
 "#-#-#-#-#  mako.po (PROJECT VERSION)  #-#-#-#-#\n"
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-12-15 00:27+0000\n"
+"POT-Creation-Date: 2026-12-21 00:24+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -357,7 +357,7 @@ msgstr ""
 #. yet reached the point in its processing by the servers where its
 #. duration is determined.
 #: cms/djangoapps/contentstore/models.py:559
-#: cms/djangoapps/contentstore/video_storage_handlers.py:529
+#: cms/djangoapps/contentstore/video_storage_handlers.py:636
 #: openedx/core/djangoapps/api_admin/models.py:42
 msgid "Pending"
 msgstr ""
@@ -369,7 +369,7 @@ msgstr ""
 #. Translators: This is the status for a video that the servers have failed to
 #. process
 #: cms/djangoapps/contentstore/models.py:561
-#: cms/djangoapps/contentstore/video_storage_handlers.py:123
+#: cms/djangoapps/contentstore/video_storage_handlers.py:118
 msgid "Failed"
 msgstr ""
 
@@ -526,130 +526,130 @@ msgstr ""
 
 #. #-#-#-#-#  django.po (0.1a)  #-#-#-#-#
 #. Translators: This is the status of an active video upload
-#: cms/djangoapps/contentstore/video_storage_handlers.py:115
+#: cms/djangoapps/contentstore/video_storage_handlers.py:110
 #: cms/templates/import.html:114
 msgid "Uploading"
 msgstr ""
 
 #. Translators: This is the status for a video that the servers are currently
 #. processing
-#: cms/djangoapps/contentstore/video_storage_handlers.py:117
+#: cms/djangoapps/contentstore/video_storage_handlers.py:112
 msgid "In Progress"
 msgstr ""
 
 #. Translators: This is the status for a video that the servers have
 #. successfully processed
-#: cms/djangoapps/contentstore/video_storage_handlers.py:119
+#: cms/djangoapps/contentstore/video_storage_handlers.py:114
 #: openedx/core/djangoapps/content_staging/data.py:21
 msgid "Ready"
 msgstr ""
 
 #. Translators: This is the status for a video that is uploaded completely
-#: cms/djangoapps/contentstore/video_storage_handlers.py:121
+#: cms/djangoapps/contentstore/video_storage_handlers.py:116
 msgid "Uploaded"
 msgstr ""
 
 #. Translators: This is the status for a video that is cancelled during upload
 #. by user
-#: cms/djangoapps/contentstore/video_storage_handlers.py:125
+#: cms/djangoapps/contentstore/video_storage_handlers.py:120
 msgid "Cancelled"
 msgstr ""
 
 #. Translators: This is the status for a video which has failed
 #. due to being flagged as a duplicate by an external or internal CMS
-#: cms/djangoapps/contentstore/video_storage_handlers.py:128
+#: cms/djangoapps/contentstore/video_storage_handlers.py:123
 msgid "Failed Duplicate"
 msgstr ""
 
 #. Translators: This is the status for a video which has duplicate token for
 #. youtube
-#: cms/djangoapps/contentstore/video_storage_handlers.py:130
+#: cms/djangoapps/contentstore/video_storage_handlers.py:125
 msgid "YouTube Duplicate"
 msgstr ""
 
 #. Translators: This is the status for a video for which an invalid
 #. processing token was provided in the course settings
-#: cms/djangoapps/contentstore/video_storage_handlers.py:133
+#: cms/djangoapps/contentstore/video_storage_handlers.py:128
 msgid "Invalid Token"
 msgstr ""
 
 #. Translators: This is the status for a video that was included in a course
 #. import
-#: cms/djangoapps/contentstore/video_storage_handlers.py:135
+#: cms/djangoapps/contentstore/video_storage_handlers.py:130
 msgid "Imported"
 msgstr ""
 
 #. Translators: This is the status for a video that is in an unknown state
-#: cms/djangoapps/contentstore/video_storage_handlers.py:137
+#: cms/djangoapps/contentstore/video_storage_handlers.py:132
 msgid "Unknown"
 msgstr ""
 
 #. Translators: This is the status for a video that is having its
 #. transcription in progress on servers
-#: cms/djangoapps/contentstore/video_storage_handlers.py:139
+#: cms/djangoapps/contentstore/video_storage_handlers.py:134
 msgid "Transcription in Progress"
 msgstr ""
 
 #. Translators: This is the status for a video whose transcription is complete
-#: cms/djangoapps/contentstore/video_storage_handlers.py:141
+#: cms/djangoapps/contentstore/video_storage_handlers.py:136
 msgid "Transcript Ready"
 msgstr ""
 
 #. Translators: This is the status for a video whose transcription job was
 #. failed for some languages
-#: cms/djangoapps/contentstore/video_storage_handlers.py:143
+#: cms/djangoapps/contentstore/video_storage_handlers.py:138
 msgid "Partial Failure"
 msgstr ""
 
 #. Translators: This is the status for a video whose transcription job has
 #. failed altogether
-#: cms/djangoapps/contentstore/video_storage_handlers.py:145
+#: cms/djangoapps/contentstore/video_storage_handlers.py:140
 msgid "Transcript Failed"
 msgstr ""
 
-#: cms/djangoapps/contentstore/video_storage_handlers.py:334
+#: cms/djangoapps/contentstore/video_storage_handlers.py:441
 msgid "An image file is required."
 msgstr ""
 
 #. Translators: This is the header for a CSV file column
 #. containing URLs for video encodings for the named profile
 #. (e.g. desktop, mobile high quality, mobile low quality)
-#: cms/djangoapps/contentstore/video_storage_handlers.py:507
+#: cms/djangoapps/contentstore/video_storage_handlers.py:614
 #, python-brace-format
 msgid "{profile_name} URL"
 msgstr ""
 
-#: cms/djangoapps/contentstore/video_storage_handlers.py:512
+#: cms/djangoapps/contentstore/video_storage_handlers.py:619
 #: lms/djangoapps/instructor/views/api.py:1516
 #: lms/templates/instructor/instructor_dashboard_2/generate_registarion_codes_modal.html:59
 msgid "Name"
 msgstr ""
 
-#: cms/djangoapps/contentstore/video_storage_handlers.py:513
+#: cms/djangoapps/contentstore/video_storage_handlers.py:620
 msgid "Duration"
 msgstr ""
 
-#: cms/djangoapps/contentstore/video_storage_handlers.py:514
+#: cms/djangoapps/contentstore/video_storage_handlers.py:621
 msgid "Date Added"
 msgstr ""
 
-#: cms/djangoapps/contentstore/video_storage_handlers.py:515
+#: cms/djangoapps/contentstore/video_storage_handlers.py:622
 #: xmodule/video_block/video_xfields.py:209
 msgid "Video ID"
 msgstr ""
 
-#: cms/djangoapps/contentstore/video_storage_handlers.py:516
+#: cms/djangoapps/contentstore/video_storage_handlers.py:623
 msgid "Status"
 msgstr ""
 
 #. Translators: This is the suggested filename when downloading the URL
 #. listing for videos uploaded through Studio
-#: cms/djangoapps/contentstore/video_storage_handlers.py:562
+#: cms/djangoapps/contentstore/video_storage_handlers.py:669
 #, python-brace-format
 msgid "{course}_video_urls"
 msgstr ""
 
-#: cms/djangoapps/contentstore/video_storage_handlers.py:935
+#: cms/djangoapps/contentstore/video_storage_handlers.py:1042
 msgid "A non zero positive integer is expected"
 msgstr ""
 
@@ -1318,7 +1318,7 @@ msgstr ""
 
 #: common/djangoapps/course_modes/helpers.py:48
 #: lms/djangoapps/branding/api.py:332 lms/djangoapps/branding/api.py:407
-#: lms/djangoapps/courseware/views/views.py:2393
+#: lms/djangoapps/courseware/views/views.py:2301
 #: openedx/core/djangoapps/user_authn/views/registration_form.py:1096
 #: lms/templates/static_templates/honor.html:5
 #: lms/templates/static_templates/honor.html:10
@@ -3580,7 +3580,7 @@ msgid "More about {fullname}'s accomplishment"
 msgstr ""
 
 #: lms/djangoapps/certificates/views/webview.py:768
-#: lms/djangoapps/courseware/views/views.py:327
+#: lms/djangoapps/courseware/views/views.py:332
 #: lms/templates/certificates/proctoring_blocked.html:12
 msgid "Certificate temporarily unavailable"
 msgstr ""
@@ -3958,6 +3958,11 @@ msgstr ""
 msgid "{course_name} is no longer available."
 msgstr ""
 
+#: lms/djangoapps/courseware/block_render.py:1549
+#: lms/templates/vert_module_lazy_bootstrap.html:31
+msgid "This question could not be loaded."
+msgstr ""
+
 #: lms/djangoapps/courseware/course_tools.py:77
 msgid "Financial Assistance"
 msgstr ""
@@ -4228,7 +4233,7 @@ msgid ""
 msgstr ""
 
 #: lms/djangoapps/courseware/tabs.py:36
-#: lms/djangoapps/courseware/views/views.py:2346
+#: lms/djangoapps/courseware/views/views.py:2254
 #: openedx/features/course_experience/__init__.py:91 xmodule/tabs.py:490
 #: cms/templates/widgets/header.html:69 cms/templates/widgets/header.html:73
 #: cms/templates/widgets/header.html:130 cms/templates/widgets/header.html:258
@@ -4246,73 +4251,73 @@ msgstr ""
 msgid "Dates"
 msgstr ""
 
-#: lms/djangoapps/courseware/views/views.py:193
+#: lms/djangoapps/courseware/views/views.py:198
 msgid "Your enrollment: Audit track"
 msgstr ""
 
-#: lms/djangoapps/courseware/views/views.py:194
+#: lms/djangoapps/courseware/views/views.py:199
 msgid ""
 "You are enrolled in the audit track for this course. The audit track does "
 "not include a certificate."
 msgstr ""
 
-#: lms/djangoapps/courseware/views/views.py:205
+#: lms/djangoapps/courseware/views/views.py:210
 msgid "Your enrollment: Honor track"
 msgstr ""
 
-#: lms/djangoapps/courseware/views/views.py:206
+#: lms/djangoapps/courseware/views/views.py:211
 msgid ""
 "You are enrolled in the honor track for this course. The honor track does "
 "not include a certificate."
 msgstr ""
 
-#: lms/djangoapps/courseware/views/views.py:222
+#: lms/djangoapps/courseware/views/views.py:227
 msgid "We're working on it..."
 msgstr ""
 
-#: lms/djangoapps/courseware/views/views.py:224
+#: lms/djangoapps/courseware/views/views.py:229
 msgid ""
 "We're creating your certificate. You can keep working in your courses and a "
 "link to it will appear here and on your Dashboard when it is ready."
 msgstr ""
 
-#: lms/djangoapps/courseware/views/views.py:237
+#: lms/djangoapps/courseware/views/views.py:242
 msgid "Your certificate has been invalidated"
 msgstr ""
 
-#: lms/djangoapps/courseware/views/views.py:238
+#: lms/djangoapps/courseware/views/views.py:243
 msgid "Please contact your course team if you have any questions."
 msgstr ""
 
-#: lms/djangoapps/courseware/views/views.py:249
+#: lms/djangoapps/courseware/views/views.py:254
 msgid "Congratulations, you qualified for a certificate!"
 msgstr ""
 
-#: lms/djangoapps/courseware/views/views.py:250
-#: lms/djangoapps/courseware/views/views.py:292
+#: lms/djangoapps/courseware/views/views.py:255
+#: lms/djangoapps/courseware/views/views.py:297
 msgid "You've earned a certificate for this course."
 msgstr ""
 
-#: lms/djangoapps/courseware/views/views.py:263
+#: lms/djangoapps/courseware/views/views.py:268
 msgid "Your certificate will be available soon!"
 msgstr ""
 
-#: lms/djangoapps/courseware/views/views.py:264
-#: lms/djangoapps/courseware/views/views.py:278
+#: lms/djangoapps/courseware/views/views.py:269
+#: lms/djangoapps/courseware/views/views.py:283
 msgid ""
 "After this course officially ends, you will receive an email notification "
 "with your certificate."
 msgstr ""
 
-#: lms/djangoapps/courseware/views/views.py:277
+#: lms/djangoapps/courseware/views/views.py:282
 msgid "Your certificate will be available after the indicated date"
 msgstr ""
 
-#: lms/djangoapps/courseware/views/views.py:291
+#: lms/djangoapps/courseware/views/views.py:296
 msgid "Your certificate is available"
 msgstr ""
 
-#: lms/djangoapps/courseware/views/views.py:307
+#: lms/djangoapps/courseware/views/views.py:312
 #: lms/templates/certificates/proctoring_blocked.html:16
 #: lms/templates/dashboard/_dashboard_certificate_information.html:73
 msgid ""
@@ -4320,7 +4325,7 @@ msgid ""
 "exam is being reviewed. Please check back after the review is complete."
 msgstr ""
 
-#: lms/djangoapps/courseware/views/views.py:312
+#: lms/djangoapps/courseware/views/views.py:317
 #: lms/templates/certificates/proctoring_blocked.html:18
 #: lms/templates/dashboard/_dashboard_certificate_information.html:67
 msgid ""
@@ -4328,15 +4333,15 @@ msgid ""
 "review. Please contact support if you have questions."
 msgstr ""
 
-#: lms/djangoapps/courseware/views/views.py:316
-#: lms/djangoapps/courseware/views/views.py:318
+#: lms/djangoapps/courseware/views/views.py:321
+#: lms/djangoapps/courseware/views/views.py:323
 #: lms/templates/certificates/proctoring_blocked.html:20
 #: lms/templates/dashboard/_dashboard_certificate_information.html:69
 msgid ""
 "Complete your required proctored exam before accessing your certificate."
 msgstr ""
 
-#: lms/djangoapps/courseware/views/views.py:321
+#: lms/djangoapps/courseware/views/views.py:326
 #: lms/templates/certificates/proctoring_blocked.html:22
 #: lms/templates/dashboard/_dashboard_certificate_information.html:71
 msgid ""
@@ -4344,38 +4349,38 @@ msgid ""
 "still being confirmed. Please check back later."
 msgstr ""
 
-#: lms/djangoapps/courseware/views/views.py:344
+#: lms/djangoapps/courseware/views/views.py:349
 #: lms/templates/certificates/proctoring_blocked.html:10
 msgid "Certificate unavailable"
 msgstr ""
 
-#: lms/djangoapps/courseware/views/views.py:346
+#: lms/djangoapps/courseware/views/views.py:351
 #, python-brace-format
 msgid ""
 "You have not received a certificate because you do not have a current "
 "{platform_name} verified identity."
 msgstr ""
 
-#: lms/djangoapps/courseware/views/views.py:652
+#: lms/djangoapps/courseware/views/views.py:657
 #, python-brace-format
 msgid "To see course content, {sign_in_link} or {register_link}."
 msgstr ""
 
-#: lms/djangoapps/courseware/views/views.py:654 xmodule/discussion_block.py:187
+#: lms/djangoapps/courseware/views/views.py:659 xmodule/discussion_block.py:187
 msgid "sign in"
 msgstr ""
 
-#: lms/djangoapps/courseware/views/views.py:658
-#: lms/djangoapps/courseware/views/views.py:673 xmodule/discussion_block.py:191
+#: lms/djangoapps/courseware/views/views.py:663
+#: lms/djangoapps/courseware/views/views.py:678 xmodule/discussion_block.py:191
 msgid "register"
 msgstr ""
 
-#: lms/djangoapps/courseware/views/views.py:667
+#: lms/djangoapps/courseware/views/views.py:672
 #, python-brace-format
 msgid "{sign_in_link} or {register_link}."
 msgstr ""
 
-#: lms/djangoapps/courseware/views/views.py:669
+#: lms/djangoapps/courseware/views/views.py:674
 #: openedx/core/djangoapps/user_authn/templates/user_authn/edx_ace/passwordresetsuccess/email/body.html:25
 #: lms/templates/header/navbar-not-authenticated.html:63
 #: lms/templates/header/navbar-not-authenticated.html:67
@@ -4384,53 +4389,53 @@ msgstr ""
 msgid "Sign in"
 msgstr ""
 
-#: lms/djangoapps/courseware/views/views.py:683
+#: lms/djangoapps/courseware/views/views.py:688
 #, python-brace-format
 msgid ""
 "You must be enrolled in the course to see course content. {enroll_link_start}"
 "Enroll now{enroll_link_end}."
 msgstr ""
 
-#: lms/djangoapps/courseware/views/views.py:696
+#: lms/djangoapps/courseware/views/views.py:701
 msgid "You must be enrolled in the course to see course content."
 msgstr ""
 
-#: lms/djangoapps/courseware/views/views.py:1329
+#: lms/djangoapps/courseware/views/views.py:1334
 #: lms/djangoapps/instructor/views/api.py:175
 msgid "User does not exist."
 msgstr ""
 
-#: lms/djangoapps/courseware/views/views.py:1336
+#: lms/djangoapps/courseware/views/views.py:1341
 msgid "Invalid location."
 msgstr ""
 
-#: lms/djangoapps/courseware/views/views.py:1350
+#: lms/djangoapps/courseware/views/views.py:1355
 #, python-brace-format
 msgid "User {username} has never accessed problem {location}"
 msgstr ""
 
-#: lms/djangoapps/courseware/views/views.py:1547
+#: lms/djangoapps/courseware/views/views.py:1552
 #, python-brace-format
 msgid "You must be signed in to {platform_name} to create a certificate."
 msgstr ""
 
-#: lms/djangoapps/courseware/views/views.py:1557
+#: lms/djangoapps/courseware/views/views.py:1562
 msgid "Course is not valid"
 msgstr ""
 
-#: lms/djangoapps/courseware/views/views.py:1574
+#: lms/djangoapps/courseware/views/views.py:1579
 msgid "Your certificate will be available when you pass the course."
 msgstr ""
 
-#: lms/djangoapps/courseware/views/views.py:1587
+#: lms/djangoapps/courseware/views/views.py:1592
 msgid "Certificate has already been created."
 msgstr ""
 
-#: lms/djangoapps/courseware/views/views.py:1589
+#: lms/djangoapps/courseware/views/views.py:1594
 msgid "Certificate is being created."
 msgstr ""
 
-#: lms/djangoapps/courseware/views/views.py:2152
+#: lms/djangoapps/courseware/views/views.py:2060
 msgid ""
 "We plan to use this information to evaluate your application for financial "
 "assistance and to further develop our financial assistance program. \n"
@@ -4447,29 +4452,29 @@ msgid ""
 "processed."
 msgstr ""
 
-#: lms/djangoapps/courseware/views/views.py:2353
+#: lms/djangoapps/courseware/views/views.py:2261
 msgid ""
 "Select the course for which you want to earn a verified certificate. If the "
 "course does not appear in the list, make sure that you have enrolled in the "
 "audit track for the course."
 msgstr ""
 
-#: lms/djangoapps/courseware/views/views.py:2360
+#: lms/djangoapps/courseware/views/views.py:2268
 msgid "I certify that: "
 msgstr ""
 
-#: lms/djangoapps/courseware/views/views.py:2367
+#: lms/djangoapps/courseware/views/views.py:2275
 msgid ""
 "Paying the verified certificate fee for the above course would cause me "
 "economic hardship"
 msgstr ""
 
-#: lms/djangoapps/courseware/views/views.py:2379
+#: lms/djangoapps/courseware/views/views.py:2287
 msgid ""
 "I will work diligently to complete the course work and receive a certificate"
 msgstr ""
 
-#: lms/djangoapps/courseware/views/views.py:2391
+#: lms/djangoapps/courseware/views/views.py:2299
 #, python-brace-format
 msgid ""
 "I have read, understand, and will abide by the {honor_code_link} for the edX "
@@ -6214,7 +6219,7 @@ msgstr ""
 msgid "Image data is not valid."
 msgstr ""
 
-#: lms/djangoapps/verify_student/views.py:1136
+#: lms/djangoapps/verify_student/views.py:1139
 #, python-brace-format
 msgid "Your {platform_name} Verification Has Been Denied"
 msgstr ""
@@ -9197,13 +9202,13 @@ msgid ""
 "this field blank."
 msgstr ""
 
-#: openedx/core/djangoapps/user_api/accounts/views.py:638
+#: openedx/core/djangoapps/user_api/accounts/views.py:645
 msgid ""
 "This account has been temporarily locked due to excessive login failures. "
 "Try again later."
 msgstr ""
 
-#: openedx/core/djangoapps/user_api/accounts/views.py:648
+#: openedx/core/djangoapps/user_api/accounts/views.py:655
 #: openedx/core/djangoapps/user_authn/views/login.py:491
 #: lms/templates/provider_login.html:43
 msgid "Email or password is incorrect."
@@ -10527,26 +10532,19 @@ msgstr ""
 msgid "Symbolic Math Input"
 msgstr ""
 
-#. Translators: 'SymbolicResponse' is a problem type and should not be
-#. translated.
-#: xmodule/capa/responsetypes.py:2562
-#, python-brace-format
-msgid "An error occurred with SymbolicResponse. The error was: {error_msg}"
-msgstr ""
-
-#: xmodule/capa/responsetypes.py:2600
+#: xmodule/capa/responsetypes.py:2615
 msgid "Code Input"
 msgstr ""
 
-#: xmodule/capa/responsetypes.py:2658
+#: xmodule/capa/responsetypes.py:2673
 msgid "No answer provided."
 msgstr ""
 
-#: xmodule/capa/responsetypes.py:2677
+#: xmodule/capa/responsetypes.py:2692
 msgid "Error: No grader has been set up for this problem."
 msgstr ""
 
-#: xmodule/capa/responsetypes.py:2738
+#: xmodule/capa/responsetypes.py:2753
 #, python-brace-format
 msgid ""
 "Unable to deliver your submission to grader (Reason: {error_msg}). Please "
@@ -10554,79 +10552,79 @@ msgid ""
 msgstr ""
 
 #. Translators: 'grader' refers to the edX automatic code grader.
-#: xmodule/capa/responsetypes.py:2761
+#: xmodule/capa/responsetypes.py:2776
 msgid "Invalid grader reply. Please contact the course staff."
 msgstr ""
 
-#: xmodule/capa/responsetypes.py:2874
+#: xmodule/capa/responsetypes.py:2889
 msgid "External Grader"
 msgstr ""
 
-#: xmodule/capa/responsetypes.py:3032
+#: xmodule/capa/responsetypes.py:3047
 msgid "Math Expression Input"
 msgstr ""
 
-#: xmodule/capa/responsetypes.py:3131
+#: xmodule/capa/responsetypes.py:3146
 #, python-brace-format
 msgid ""
 "Factorial function not permitted in answer for this problem. Provided answer "
 "was: {bad_input}"
 msgstr ""
 
-#: xmodule/capa/responsetypes.py:3138
+#: xmodule/capa/responsetypes.py:3153
 #, python-brace-format
 msgid "Invalid input: Could not parse '{bad_input}' as a formula."
 msgstr ""
 
-#: xmodule/capa/responsetypes.py:3146
+#: xmodule/capa/responsetypes.py:3161
 #, python-brace-format
 msgid "Invalid input: Could not parse '{bad_input}' as a formula"
 msgstr ""
 
-#: xmodule/capa/responsetypes.py:3253
+#: xmodule/capa/responsetypes.py:3268
 msgid "Circuit Schematic Builder"
 msgstr ""
 
 #. Translators: 'SchematicResponse' is a problem type and should not be
 #. translated.
-#: xmodule/capa/responsetypes.py:3293
+#: xmodule/capa/responsetypes.py:3308
 #, python-brace-format
 msgid "Error in evaluating SchematicResponse. The error was: {error_msg}"
 msgstr ""
 
-#: xmodule/capa/responsetypes.py:3334
+#: xmodule/capa/responsetypes.py:3349
 msgid "Image Mapped Input"
 msgstr ""
 
-#: xmodule/capa/responsetypes.py:3359
+#: xmodule/capa/responsetypes.py:3374
 #, python-brace-format
 msgid "error grading {image_input_id} (input={user_input})"
 msgstr ""
 
 #. Translators: {sr_coords} are the coordinates of a rectangle
-#: xmodule/capa/responsetypes.py:3380
+#: xmodule/capa/responsetypes.py:3395
 #, python-brace-format
 msgid "Error in problem specification! Cannot parse rectangle in {sr_coords}"
 msgstr ""
 
-#: xmodule/capa/responsetypes.py:3453
+#: xmodule/capa/responsetypes.py:3468
 msgid "Annotation Input"
 msgstr ""
 
-#: xmodule/capa/responsetypes.py:3580
+#: xmodule/capa/responsetypes.py:3595
 msgid "Checkboxes With Text Input"
 msgstr ""
 
-#: xmodule/capa/responsetypes.py:3633
+#: xmodule/capa/responsetypes.py:3648
 #, python-brace-format
 msgid "Answer not provided for {input_type}"
 msgstr ""
 
-#: xmodule/capa/responsetypes.py:3879
+#: xmodule/capa/responsetypes.py:3894
 msgid "The Staff answer could not be interpreted as a number."
 msgstr ""
 
-#: xmodule/capa/responsetypes.py:3893
+#: xmodule/capa/responsetypes.py:3908
 #, python-brace-format
 msgid "Could not interpret '{given_answer}' as a number."
 msgstr ""
@@ -18397,25 +18395,25 @@ msgstr ""
 msgid "Past due"
 msgstr ""
 
-#: lms/templates/vert_module.html:81
+#: lms/templates/vert_module.html:83
 #, python-brace-format
 msgid "Loading question {number}"
 msgstr ""
 
-#: lms/templates/vert_module.html:94
+#: lms/templates/vert_module.html:96
 msgid "Reset Problems"
 msgstr ""
 
-#: lms/templates/vert_module_lazy_bootstrap.html:28
+#: lms/templates/vert_module_lazy_bootstrap.html:29
 #, python-brace-format
 msgid "Loading question {loaded} of {total}..."
 msgstr ""
 
-#: lms/templates/vert_module_lazy_bootstrap.html:29
+#: lms/templates/vert_module_lazy_bootstrap.html:30
 msgid "Some questions could not be loaded."
 msgstr ""
 
-#: lms/templates/vert_module_lazy_bootstrap.html:30
+#: lms/templates/vert_module_lazy_bootstrap.html:32
 msgid "Retry"
 msgstr ""
 
