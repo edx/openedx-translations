@@ -28,6 +28,17 @@ jobs:
       pull-requests: write
 
     steps:
+      # Open and merge the PR as the edx-translations GitHub App, not GITHUB_TOKEN. PRs and merges made
+      # with GITHUB_TOKEN don't trigger other workflows, so their checks wait for a manual
+      # "Approve and run", and a merge doesn't start the workflows that listen for pushes to main.
+      - name: Generate GitHub App token
+        id: generate_token
+        uses: actions/create-github-app-token@v1
+        with:
+          app-id: ${{ secrets.EDX_TRANSLATIONS_APP_ID }}
+          private-key: ${{ secrets.EDX_TRANSLATIONS_APP_KEY }}
+          owner: edx
+
       - name: Clone ${{ github.repository }}
         uses: actions/checkout@v5
         with:
@@ -37,7 +48,7 @@ jobs:
       - name: Create pull request
         id: createPR
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ steps.generate_token.outputs.token }}
         run: |
           REPO="${{ github.repository }}"
           COMMIT_COUNT=$(git rev-list HEAD ^origin/main | wc -l | tr -d ' ')
@@ -55,7 +66,7 @@ jobs:
       - name: Merge pull request
         id: mergePR
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ steps.generate_token.outputs.token }}
         # Do not automerge if any of the following are true.
         # 1. the job is not running on the main branch
         # 2. the job is not running as the result of a scheduled trigger (i.e. a cron)
