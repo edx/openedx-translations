@@ -49,6 +49,7 @@ make upgrade                            # Recompile requirements/*.txt from *.in
 ### Key Scripts (`scripts/`)
 
 - **`validate_translation_files.py`** — Validates `.po` and `.json` translation files for syntax errors and encoding issues. Called by CI on PRs.
+- **`check_bot_translation_prs.py`** — Extra checks for bot PRs (`automated/*` branches): a `transifex_input.json` may not lose more than 10% of its keys (the largest real loss June–Dec 2026 was 5%), and every changed messages directory must have a file for every configured language. Called by CI inside `validate-json-files`.
 - **`fix_transifex_resource_names.py`** — Renames auto-generated Transifex resource slugs to human-readable names using the Transifex API. (Transifex track only.)
 - **`release_project_sync.py`** — Syncs the main Transifex project resources/languages to versioned release projects. (Transifex track only.)
 
@@ -68,7 +69,11 @@ These 3 jobs authenticate using `EDX_TRANSLATIONS_PROD_CLIENT_ID/SECRET` and an 
 
 #### Validation workflows
 
-- **`validate-translation-files.yml`** — PR check; runs `validate_translation_files.py` for modified `.po` and `.json` files.
+- **`validate-translation-files.yml`** — PR check; runs `validate_translation_files.py` for modified `.po` and `.json` files. On bot PRs it also passes `--error-missing-keys` (translate branches) and runs `check_bot_translation_prs.py` (all `automated/*` branches).
+
+#### Bot pull requests and review
+
+Extraction and translate PRs come from the bots on `automated/extract-translation-source-files-*` and `automated/translate-*` branches. Their English comes from code already reviewed in each app's repo, and nobody can read 25 languages, so a person approving one only repeats what CI checks: ICU structure and placeholders (`formatjs verify --structural-equality`), no missing keys, every language present, and no large loss of source keys. The intended policy is that these bot PRs merge on green checks without a human review, through a branch-ruleset bypass limited to the `edx-translations` GitHub App. Every other PR, including any change to workflows or `translations-config.json`, still needs a review. Until that bypass exists, bot PRs need one approval like any other.
 - **`python-tests.yml`** — Runs pytest when non-`.po` files change (skips on pure translation file PRs).
 
 #### Cleanup & merge workflows
