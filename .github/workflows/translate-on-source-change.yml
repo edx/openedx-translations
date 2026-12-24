@@ -1,0 +1,62 @@
+# Starts "Translate source strings" for the JavaScript applications whose source strings just changed on main.
+#
+# Source files (translations/<app>/.../transifex_input.json) land on main when a nightly extraction PR merges.
+# Running translate right then, for only the apps that changed, keeps translations current without a person
+# remembering to start the workflow, and without re-running every app the way the removed daily cron did
+# (that cron was dropped in #105 when one large app kept hitting GitHub's 6-hour job limit).
+#
+# Python (PO) applications are not covered: their source files are .po files, and edx-platform still needs
+# translate-po-source-strings.yml's per_language_application option to stay under the job time limit.
+
+name: Translate changed source strings
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'translations/**/transifex_input.json'
+
+permissions:
+  contents: read
+  actions: write
+
+jobs:
+  start-translate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: clone ${{ github.repository }}
+        uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+
+      - name: find configured JavaScript applications whose source strings changed
+        id: apps
+        run: |
+          BEFORE="${{ github.event.before }}"
+          # A new branch or a force push has no usable "before" commit; compare with the parent instead.
+          if ! git cat-file -e "${BEFORE}^{commit}" 2>/dev/null; then
+            BEFORE="${{ github.sha }}^"
+          fi
+
+          # translations/<app>/... : the second path segment is the application (or, for repos with
+          # subpackages, the repo), which is how translations-config.json names it.
+          CHANGED=$(git diff --name-only "$BEFORE" "${{ github.sha }}" -- ':(glob)translations/**/transifex_input.json' \
+            | cut -d/ -f2 | sort -u)
+          CONFIGURED=$(jq -r '.javascriptApplications | keys[]' .github/translations-config.json | sort -u)
+          APPS=$(comm -12 <(echo "$CHANGED") <(echo "$CONFIGURED") | paste -sd, -)
+
+          echo "Source files changed for: $(echo $CHANGED)"
+          echo "Configured apps to translate: ${APPS:-none}"
+          echo "apps=$APPS" >> "$GITHUB_OUTPUT"
+
+      # workflow_dispatch events started with GITHUB_TOKEN do create workflow runs (unlike most GITHUB_TOKEN events).
+      - name: start translate-json-source-strings for those applications
+        if: ${{ steps.apps.outputs.apps != '' }}
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh workflow run translate-json-source-strings.yml \
+            --repo "${{ github.repository }}" \
+            --ref main \
+            -f application_name="${{ steps.apps.outputs.apps }}"
