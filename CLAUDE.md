@@ -49,7 +49,7 @@ make upgrade                            # Recompile requirements/*.txt from *.in
 ### Key Scripts (`scripts/`)
 
 - **`validate_translation_files.py`** — Validates `.po` and `.json` translation files for syntax errors and encoding issues. Called by CI on PRs.
-- **`check_bot_translation_prs.py`** — Extra checks for bot PRs (`automated/*` branches): a `transifex_input.json` may not lose more than 10% of its keys (the largest real loss June–Dec 2026 was 5%), and every changed messages directory must have a file for every configured language. Called by CI inside `validate-json-files`.
+- **`check_bot_translation_prs.py`** — Extra checks for bot PRs (`automated/*` branches): a `transifex_input.json` may not lose more than 10% of its keys (the largest real loss June–Dec 2026 was 5%; deleting the file counts as losing all of them), and in every changed or deleted-from messages directory each configured language must have a file containing every key in `transifex_input.json`. JSON only. Called by CI inside `validate-json-files`.
 - **`fix_transifex_resource_names.py`** — Renames auto-generated Transifex resource slugs to human-readable names using the Transifex API. (Transifex track only.)
 - **`release_project_sync.py`** — Syncs the main Transifex project resources/languages to versioned release projects. (Transifex track only.)
 

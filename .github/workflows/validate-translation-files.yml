@@ -84,9 +84,10 @@ jobs:
           exit $has_validation_errors
 
       # The checks a reviewer would otherwise do by hand on a bot PR: no large loss of source keys
-      # (e.g. extraction ran against the wrong branch) and a file for every configured language.
+      # (e.g. extraction ran against the wrong branch), and in each changed messages directory every
+      # configured language has a file with every source key (e.g. a translate run skipped a language).
       # See scripts/check_bot_translation_prs.py.
-      - name: Check bot pull request (source key loss, every language present)
+      - name: Check bot pull request (source key loss, every language complete)
         id: check_bot_pr
         if: steps.filter.outputs.changedtranslations == 'true' && matrix.file-type == 'json' && startsWith(github.head_ref, 'automated/')
         run: |
