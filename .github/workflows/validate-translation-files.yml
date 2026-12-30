@@ -90,9 +90,19 @@ jobs:
         id: check_bot_pr
         if: steps.filter.outputs.changedtranslations == 'true' && matrix.file-type == 'json' && startsWith(github.head_ref, 'automated/')
         run: |
+          has_errors=0
           git fetch --no-tags --depth=1 origin ${{ github.event.pull_request.base.sha }}
           python scripts/check_bot_translation_prs.py --base-ref ${{ github.event.pull_request.base.sha }} \
-            ${{ steps.filter.outputs.changedtranslations_files }}
+            ${{ steps.filter.outputs.changedtranslations_files }} 2>bot_pr_errors.txt || has_errors=1
+          cat bot_pr_errors.txt
+
+          {
+            echo 'BOT_PR_ERRORS<<EOF'
+            fold -w 100 -s bot_pr_errors.txt
+            echo EOF
+          } >> "$GITHUB_OUTPUT"
+
+          exit $has_errors
 
       - name: Post translation validation results as a comment
         # Due to GitHub Actions security reasons posting a comment isn't possible on fork pull requests.
@@ -111,7 +121,8 @@ jobs:
             :warning: There are errors in the `.${{ matrix.file-type }}` translation files:
 
             ```
-            ${{ steps.validate_translation_files.outputs.VALIDATION_ERRORS || 'No errors were reported.' }}
+            ${{ steps.validate_translation_files.outputs.VALIDATION_ERRORS || 'No errors were reported by validate_translation_files.py.' }}
+            ${{ steps.check_bot_pr.outputs.BOT_PR_ERRORS }}
             ```
 
             This comment has been posted by the `validate-translation-files.yml` GitHub Actions workflow.

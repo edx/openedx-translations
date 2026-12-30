@@ -70,11 +70,13 @@ These 3 jobs authenticate using `EDX_TRANSLATIONS_PROD_CLIENT_ID/SECRET` and an 
 #### Validation workflows
 
 - **`validate-translation-files.yml`** — PR check; runs `validate_translation_files.py` for modified `.po` and `.json` files. On bot PRs it also passes `--error-missing-keys` (translate branches) and runs `check_bot_translation_prs.py` (all `automated/*` branches).
+- **`python-tests.yml`** — Runs pytest when non-`.po` files change (skips on pure translation file PRs).
 
 #### Bot pull requests and review
 
 Extraction and translate PRs come from the bots on `automated/extract-translation-source-files-*` and `automated/translate-*` branches. Their English comes from code already reviewed in each app's repo, and nobody can read 25 languages, so a person approving one only repeats what CI checks: ICU structure and placeholders (`formatjs verify --structural-equality`), no missing keys, every language present, and no large loss of source keys. The intended policy is that these bot PRs merge on green checks without a human review, through a branch-ruleset bypass limited to the `edx-translations` GitHub App. Every other PR, including any change to workflows or `translations-config.json`, still needs a review. Until that bypass exists, bot PRs need one approval like any other.
-- **`python-tests.yml`** — Runs pytest when non-`.po` files change (skips on pure translation file PRs).
+
+The bypass covers JSON-only bot PRs (JavaScript apps). `check_bot_translation_prs.py` reads only JSON, and `validate_translation_files.py` skips the English `.po` source files, so extraction PRs that change `.po` files (Python apps such as edx-platform) still need a review until a `.po` key-loss check exists.
 
 #### Cleanup & merge workflows
 
