@@ -68,7 +68,11 @@ jobs:
         if: steps.filter.outputs.changedtranslations == 'true'
         run: |
           has_validation_errors=0
-          python scripts/validate_translation_files.py --types ${{ matrix.file-type }} ${{ steps.filter.outputs.changedtranslations_files }} 2>validation_errors.txt || has_validation_errors=1
+          # Translate bot PRs write every key for every language, so a missing key there is a real error.
+          # Older hand-made translation files can have gaps, so other PRs keep the default.
+          python scripts/validate_translation_files.py --types ${{ matrix.file-type }} \
+            ${{ startsWith(github.head_ref, 'automated/translate-') && '--error-missing-keys' || '' }} \
+            ${{ steps.filter.outputs.changedtranslations_files }} 2>validation_errors.txt || has_validation_errors=1
           cat validation_errors.txt
 
           {
@@ -78,6 +82,28 @@ jobs:
           } >> "$GITHUB_OUTPUT"
 
           exit $has_validation_errors
+
+      # The checks a reviewer would otherwise do by hand on a bot PR: no large loss of source keys
+      # (e.g. extraction ran against the wrong branch), and in each changed messages directory every
+      # configured language has a file with every source key (e.g. a translate run skipped a language).
+      # See scripts/check_bot_translation_prs.py.
+      - name: Check bot pull request (source key loss, every language complete)
+        id: check_bot_pr
+        if: steps.filter.outputs.changedtranslations == 'true' && matrix.file-type == 'json' && startsWith(github.head_ref, 'automated/')
+        run: |
+          has_errors=0
+          git fetch --no-tags --depth=1 origin ${{ github.event.pull_request.base.sha }}
+          python scripts/check_bot_translation_prs.py --base-ref ${{ github.event.pull_request.base.sha }} \
+            ${{ steps.filter.outputs.changedtranslations_files }} 2>bot_pr_errors.txt || has_errors=1
+          cat bot_pr_errors.txt
+
+          {
+            echo 'BOT_PR_ERRORS<<EOF'
+            fold -w 100 -s bot_pr_errors.txt
+            echo EOF
+          } >> "$GITHUB_OUTPUT"
+
+          exit $has_errors
 
       - name: Post translation validation results as a comment
         # Due to GitHub Actions security reasons posting a comment isn't possible on fork pull requests.
@@ -96,7 +122,8 @@ jobs:
             :warning: There are errors in the `.${{ matrix.file-type }}` translation files:
 
             ```
-            ${{ steps.validate_translation_files.outputs.VALIDATION_ERRORS || 'No errors were reported.' }}
+            ${{ steps.validate_translation_files.outputs.VALIDATION_ERRORS || 'No errors were reported by validate_translation_files.py.' }}
+            ${{ steps.check_bot_pr.outputs.BOT_PR_ERRORS }}
             ```
 
             This comment has been posted by the `validate-translation-files.yml` GitHub Actions workflow.

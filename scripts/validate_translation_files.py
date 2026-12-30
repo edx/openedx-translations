@@ -83,7 +83,7 @@ def validate_translation_file(translation_file, error_missing_keys=False):
     if translation_file.endswith('.po'):
         return validate_po_translation_file(translation_file)
     elif translation_file.endswith('.json'):
-        return validate_json_translation_file(translation_file)
+        return validate_json_translation_file(translation_file, error_missing_keys)
     else:
         raise RuntimeError(f'File not supported: {translation_file}')
 

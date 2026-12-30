@@ -2,13 +2,17 @@
 Tests for the validate_translation_files.py script.
 """
 
+import json
 import os.path
 import re
 import pytest
 from argparse import ArgumentParser
 
+from path import Path
+
 from ..validate_translation_files import (
     get_translation_files,
+    validate_translation_file,
     validate_translation_files,
     parse_types_argument,
 )
@@ -152,3 +156,21 @@ def test_parse_types_argument_empty_and_whitespace():
     args = MockArgs('json, , po')
     result = parse_types_argument(parser, args)
     assert result == ['json', 'po']
+
+
+def test_error_missing_keys_reaches_the_json_validator(tmp_path):
+    """
+    --error-missing-keys must be passed through to formatjs: a file missing 2 of 3 keys fails only with the flag.
+    """
+    messages = tmp_path / 'src' / 'i18n' / 'messages'
+    messages.mkdir(parents=True)
+    (messages.parent / 'transifex_input.json').write_text(json.dumps({
+        'app_name': 'The App',
+        'greeting': 'Hello {name}',
+        'farewell': 'Goodbye',
+    }))
+    translation = messages / 'es.json'
+    translation.write_text(json.dumps({'app_name': 'La App'}))
+
+    assert validate_translation_file(Path(str(translation))).is_valid
+    assert not validate_translation_file(Path(str(translation)), error_missing_keys=True).is_valid
